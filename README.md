@@ -123,3 +123,16 @@ The global **Document-Oriented NoSQL Database** market is estimated at **$10B–
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Document-Oriented-Nosql-Database&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Document-Oriented-Nosql-Database&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Document-Oriented NoSQL Databases**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new databases
+- 📢 **Share** it with your team, friends, and the developer community
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-%E2%98%95%20Buy%20me%20a%20coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
