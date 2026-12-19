@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Document-Oriented-Nosql-Database/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Document-Oriented-Nosql-Database?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Document-Oriented-Nosql-Database/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Document-Oriented-Nosql-Database?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Document-Oriented-Nosql-Database/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Document-Oriented-Nosql-Database?style=flat-square&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -18,7 +18,7 @@
 
 This repository tracks the leading **SaaS/commercial platforms** and **open-source GitHub projects** for **Document-Oriented NoSQL Databases**. These systems store, index, and query semi-structured **JSON**, **BSON**, and **YAML** documents natively—supporting flexible schemas, nested array/object indexing, aggregation pipelines, ACID multi-document transactions, horizontal sharding, and hybrid relational/document (`JSONB`) querying.
 
-Whether you are a backend engineer, full-stack developer, database architect, or mobile builder, this guide helps you compare **managed cloud document databases** (pricing, free tier limits, company scale) and **self-hosted open-source NoSQL engines** (ranked by GitHub stars).
+Whether you are a backend engineer, full-stack developer, database architect, or mobile builder, this guide helps you compare **managed cloud document databases** (pricing, free tier limits, company scale) and **self-hosted open-source NoSQL engines** (ranked by GitHub_Stars).
 
 Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
@@ -59,63 +59,63 @@ The global **Document-Oriented NoSQL Database** market is estimated at **$10B–
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Open-source, MySQL-compatible distributed HTAP database supporting native `JSON` document columns, multi-valued indexes, and elastic horizontal scaling.
 
-- **[SurrealDB (`surrealdb/surrealdb`)](https://github.com/surrealdb/surrealdb)** [![GitHub stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
+- **[SurrealDB (`surrealdb/surrealdb`)](https://github.com/surrealdb/surrealdb)** [![GitHub_Stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
   Modern, multi-model open-source cloud database written in Rust combining schemafull/schemaless documents, graph edges, and real-time WebSocket live queries.
 
-- **[MongoDB Community Server (`mongodb/mongo`)](https://github.com/mongodb/mongo)** [![GitHub stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
+- **[MongoDB Community Server (`mongodb/mongo`)](https://github.com/mongodb/mongo)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
   Source-available (SSPL) flagship document database featuring the WiredTiger storage engine, rich aggregation framework, replica sets, and sharded clusters.
 
-- **[RethinkDB (`rethinkdb/rethinkdb`)](https://github.com/rethinkdb/rethinkdb)** [![GitHub stars](https://img.shields.io/github/stars/rethinkdb/rethinkdb?style=social&color=white)](https://github.com/rethinkdb/rethinkdb/stargazers)  
+- **[RethinkDB (`rethinkdb/rethinkdb`)](https://github.com/rethinkdb/rethinkdb)** [![GitHub_Stars](https://img.shields.io/github/stars/rethinkdb/rethinkdb?style=social&color=white)](https://github.com/rethinkdb/rethinkdb/stargazers)  
   Open-source distributed JSON document database built specifically for real-time web applications, pushing live JSON query updates directly to connected clients.
 
-- **[RxDB (`pubkey/rxdb`)](https://github.com/pubkey/rxdb)** [![GitHub stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
+- **[RxDB (`pubkey/rxdb`)](https://github.com/pubkey/rxdb)** [![GitHub_Stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
   Fast, local-first, reactive JavaScript/TypeScript NoSQL document database for browsers, Electron, and mobile apps with pluggable replication for CouchDB, GraphQL, and PostgreSQL.
 
-- **[PostgreSQL (`postgres/postgres`)](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL (`postgres/postgres`)](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   World's most advanced open-source relational database featuring binary `JSONB` document storage, SQL/JSON path queries, and GIN/GiST indexes that rival standalone document stores.
 
-- **[LowDB (`typicode/lowdb`)](https://github.com/typicode/lowdb)** [![GitHub stars](https://img.shields.io/github/stars/typicode/lowdb?style=social&color=white)](https://github.com/typicode/lowdb/stargazers)  
+- **[LowDB (`typicode/lowdb`)](https://github.com/typicode/lowdb)** [![GitHub_Stars](https://img.shields.io/github/stars/typicode/lowdb?style=social&color=white)](https://github.com/typicode/lowdb/stargazers)  
   Simple, type-safe open-source local JSON database for Node.js, TypeScript, and browsers ideal for prototyping, CLI tools, and embedded storage.
 
-- **[PouchDB (`pouchdb/pouchdb`)](https://github.com/pouchdb/pouchdb)** [![GitHub stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
+- **[PouchDB (`pouchdb/pouchdb`)](https://github.com/pouchdb/pouchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
   Open-source in-browser JavaScript document database inspired by Apache CouchDB that stores JSON locally in IndexedDB and syncs bidirectionally when connectivity returns.
 
-- **[ScyllaDB (`scylladb/scylladb`)](https://github.com/scylladb/scylladb)** [![GitHub stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
+- **[ScyllaDB (`scylladb/scylladb`)](https://github.com/scylladb/scylladb)** [![GitHub_Stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
   High-performance, low-latency C++ NoSQL database compatible with Apache Cassandra and Amazon DynamoDB APIs (Alternator) for high-throughput document and key-value workloads.
 
-- **[ArangoDB (`arangodb/arangodb`)](https://github.com/arangodb/arangodb)** [![GitHub stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
+- **[ArangoDB (`arangodb/arangodb`)](https://github.com/arangodb/arangodb)** [![GitHub_Stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
   Scalable open-source multi-model database natively uniting JSON document storage, graph traversals, and key-value access under a single declarative query language (AQL).
 
-- **[WatermelonDB (`Nozbe/WatermelonDB`)](https://github.com/Nozbe/WatermelonDB)** [![GitHub stars](https://img.shields.io/github/stars/Nozbe/WatermelonDB?style=social&color=white)](https://github.com/Nozbe/WatermelonDB/stargazers)  
+- **[WatermelonDB (`Nozbe/WatermelonDB`)](https://github.com/Nozbe/WatermelonDB)** [![GitHub_Stars](https://img.shields.io/github/stars/Nozbe/WatermelonDB?style=social&color=white)](https://github.com/Nozbe/WatermelonDB/stargazers)  
   Reactive, lazy-loaded local-first database framework for React and React Native apps built on SQLite with offline sync capabilities.
 
-- **[FerretDB (`ferretdb/FerretDB`)](https://github.com/ferretdb/FerretDB)** [![GitHub stars](https://img.shields.io/github/stars/ferretdb/FerretDB?style=social&color=white)](https://github.com/ferretdb/FerretDB/stargazers)  
+- **[FerretDB (`ferretdb/FerretDB`)](https://github.com/ferretdb/FerretDB)** [![GitHub_Stars](https://img.shields.io/github/stars/ferretdb/FerretDB?style=social&color=white)](https://github.com/ferretdb/FerretDB/stargazers)  
   Truly open-source (Apache 2.0) MongoDB-compatible document database proxy that translates MongoDB wire protocol commands into SQL on top of PostgreSQL and SQLite.
 
-- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   High-performance, Apache 2.0-licensed distributed SQL database supporting PostgreSQL-compatible `JSONB` documents, GIN indexes, and geo-distributed Raft replication.
 
-- **[LiteDB (`litedb-org/LiteDB`)](https://github.com/litedb-org/LiteDB)** [![GitHub stars](https://img.shields.io/github/stars/litedb-org/LiteDB?style=social&color=white)](https://github.com/litedb-org/LiteDB/stargazers)  
+- **[LiteDB (`litedb-org/LiteDB`)](https://github.com/litedb-org/LiteDB)** [![GitHub_Stars](https://img.shields.io/github/stars/litedb-org/LiteDB?style=social&color=white)](https://github.com/litedb-org/LiteDB/stargazers)  
   Lightweight, serverless single-file embedded NoSQL document database written in C#/.NET with a MongoDB-like API and LINQ querying.
 
-- **[Apache CouchDB (`apache/couchdb`)](https://github.com/apache/couchdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
+- **[Apache CouchDB (`apache/couchdb`)](https://github.com/apache/couchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
   Pioneering open-source JSON document database built in Erlang featuring an HTTP/REST API, MapReduce/Mango queries, multi-master replication, and seamless offline sync.
 
-- **[OrientDB (`orientechnologies/orientdb`)](https://github.com/orientechnologies/orientdb)** [![GitHub stars](https://img.shields.io/github/stars/orientechnologies/orientdb?style=social&color=white)](https://github.com/orientechnologies/orientdb/stargazers)  
+- **[OrientDB (`orientechnologies/orientdb`)](https://github.com/orientechnologies/orientdb)** [![GitHub_Stars](https://img.shields.io/github/stars/orientechnologies/orientdb?style=social&color=white)](https://github.com/orientechnologies/orientdb/stargazers)  
   Open-source multi-model NoSQL database written in Java supporting schema-less, schema-full, or schema-mixed JSON documents alongside graph relationships.
 
-- **[RavenDB (`ravendb/ravendb`)](https://github.com/ravendb/ravendb)** [![GitHub stars](https://img.shields.io/github/stars/ravendb/ravendb?style=social&color=white)](https://github.com/ravendb/ravendb/stargazers)  
+- **[RavenDB (`ravendb/ravendb`)](https://github.com/ravendb/ravendb)** [![GitHub_Stars](https://img.shields.io/github/stars/ravendb/ravendb?style=social&color=white)](https://github.com/ravendb/ravendb/stargazers)  
   High-performance open-source NoSQL document database written in C#/.NET featuring multi-document ACID transactions, automatic index creation, and multi-master replication.
 
-- **[DocumentDB (`microsoft/documentdb`)](https://github.com/microsoft/documentdb)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/documentdb?style=social&color=white)](https://github.com/microsoft/documentdb/stargazers)  
+- **[DocumentDB (`microsoft/documentdb`)](https://github.com/microsoft/documentdb)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/documentdb?style=social&color=white)](https://github.com/microsoft/documentdb/stargazers)  
   Open-source (MIT-licensed) BSON document database engine built natively on PostgreSQL providing MongoDB-compatible CRUD, aggregation pipelines, and vector indexing.
 
-- **[Marten (`JasperFx/marten`)](https://github.com/JasperFx/marten)** [![GitHub stars](https://img.shields.io/github/stars/JasperFx/marten?style=social&color=white)](https://github.com/JasperFx/marten/stargazers)  
+- **[Marten (`JasperFx/marten`)](https://github.com/JasperFx/marten)** [![GitHub_Stars](https://img.shields.io/github/stars/JasperFx/marten?style=social&color=white)](https://github.com/JasperFx/marten/stargazers)  
   Open-source .NET transactional document database and event store built on top of PostgreSQL's `JSONB` engine with rich LINQ querying.
 
 ---
@@ -136,3 +136,12 @@ If you found this curated list helpful:
 - 📢 **Share** it with your team, friends, and the developer community
 
 <a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-%E2%98%95%20Buy%20me%20a%20coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Document-Oriented-Nosql-Database&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Document-Oriented-Nosql-Database_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Document-Oriented-Nosql-Database_growth.svg">
+  </picture>
+</a>
