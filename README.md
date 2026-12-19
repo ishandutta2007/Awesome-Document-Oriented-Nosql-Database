@@ -42,65 +42,19 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas](https://mongodb.com)**  
-
-  Flagship cloud document database platform storing rich BSON documents with expressive aggregation pipelines, multi-document ACID transactions, horizontal sharding, and integrated Atlas Search.
-
-
-
-- **[Neon & Supabase (Managed PostgreSQL JSONB)](https://neon.tech)**  
-
-  Serverless and developer-first cloud PostgreSQL platforms combining relational SQL with high-performance binary `JSONB` document storage, GIN indexing, and instant branching.
-
-
-
-- **[PlanetScale (Managed MySQL / Vitess JSON)](https://planetscale.com)**  
-
-  Cloud-native MySQL platform powered by Vitess supporting native `JSON` columns, functional indexes, non-blocking schema migrations, and horizontal sharding.
-
-
-
-- **[Couchbase Capella](https://couchbase.com)**  
-
-  Managed cloud NoSQL document database combining memory-first key-value caching, SQL++ (N1QL) declarative JSON querying, full-text/vector search, and mobile offline sync.
-
-
-
-- **[DataStax Astra DB (Serverless Cassandra & JSON API)](https://datastax.com)**  
-
-  Cloud-native, multi-region database built on Apache Cassandra featuring a MongoDB-compatible JSON Document API, vector search, and zero-ops scaling.
-
-
-
-- **[Amazon DynamoDB](https://amazon.com)**  
-
-  Fully managed serverless key-value and JSON document database delivering single-digit millisecond latency at any scale with global tables and DynamoDB Streams.
-
-
-
-- **[Redis Cloud (JSON & Query Engine)](https://redis.io)**  
-
-  Managed in-memory data platform supporting native JSON document storage (`RedisJSON`), secondary indexing, and sub-millisecond document retrieval.
-
-
-
-- **[CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Distributed SQL database offering PostgreSQL-compatible `JSONB` document columns, inverted indexes, and multi-region serializable ACID survivability.
-
-
-
-- **[Fauna](https://fauna.com)**  
-
-  Serverless, globally distributed document-relational database featuring FQL querying, strict ACID consistency across regions, and native GraphQL APIs.
-
-
-
-- **[Google Cloud Firestore](https://google.com)**  
-
-  Serverless NoSQL document database engineered for mobile and web applications with hierarchical collections, real-time listeners, and automatic offline client caching.
+| Platform | Description | Starting Price | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon DynamoDB](https://amazon.com)** | Fully managed serverless key-value and JSON document database delivering single-digit millisecond latency at any scale with global tables and DynamoDB Streams. | **$0.25/GB-mo** storage; **$1.25/1M** writes & **$0.25/1M** reads (On-Demand) or **$0.00065/WCU-hr** (Provisioned). | **Always Free:** 25 GB storage, 25 WCU, 25 RCU (Provisioned mode only), and 2.5M stream read requests/month. | **~$638B+ annual revenue** / ~$2.3T+ market cap (Amazon) |
+| **[Google Cloud Firestore](https://google.com)** | Serverless NoSQL document database engineered for mobile and web applications with hierarchical collections, real-time listeners, and automatic offline client caching. | **$0.18/GiB-mo** storage; **$0.06/100K** reads, **$0.18/100K** writes, **$0.02/100K** deletes. | **Always Free:** 1 GiB storage, 50,000 reads/day, 20,000 writes/day, 20,000 deletes/day, 10 GiB egress/month (1 DB/project). | **~$350B+ annual revenue** / ~$2.3T+ market cap (Google / Alphabet) |
+| **[MongoDB Atlas](https://mongodb.com)** | Flagship cloud document database platform storing rich BSON documents with expressive aggregation pipelines, multi-document ACID transactions, horizontal sharding, and integrated Atlas Search. | **~$8–$30/mo** (Flex tier for 5 GB) or **~$57/mo** (Dedicated M10+). | **Always Free (M0):** 512 MB storage, shared vCPU/RAM, 500 max connections, ~100 ops/sec, 10 GB/wk transfer, 1 cluster/project (pauses after 30 days inactivity). | **~$2.46B FY26 revenue** / ~$20B–$27B market cap (NASDAQ: MDB) |
+| **[Supabase (Managed PostgreSQL JSONB)](https://supabase.com)** | Developer-first cloud PostgreSQL platform combining relational SQL with high-performance binary `JSONB` document storage, GIN indexing, auth, and edge functions. | **$25/mo** (Pro Plan, includes $10 compute credit, 8 GB DB, 100 GB storage). | **Always Free:** 2 active projects, 500 MB DB/project, 1 GB file storage, 50K MAUs, 5 GB egress/mo, 500K edge function invocations/mo (pauses after 7 days inactivity). | **$10.5B valuation** (Series F, June 2026) |
+| **[CockroachDB Cloud](https://cockroachlabs.com)** | Distributed SQL database offering PostgreSQL-compatible `JSONB` document columns, inverted indexes, and multi-region serializable ACID survivability. | **$0.18/hr** (Standard, 2 vCPUs) or **$0.60/hr** (Advanced, 4 vCPUs). | **Always Free (Basic):** 50M Request Units/mo, 10 GiB storage/mo ($15/mo credit), plus one-time $400 free trial credit. | **$5B peak valuation** (~$1.83B secondary; ~$120M–$160M est. revenue) |
+| **[Redis Cloud (JSON & Query Engine)](https://redis.io)** | Managed in-memory data platform supporting native JSON document storage (`RedisJSON`), secondary indexing, and sub-millisecond document retrieval. | **$5/mo** (Essentials, 250 MB–100 GB) or **$200/mo min** (Pro, $0.014/hr+). | **Always Free:** 30 MB storage, 1 shared cloud database, best-effort SLA. | **$2B peak valuation** ($300M+ ARR) |
+| **[DataStax Astra DB (Serverless Cassandra & JSON API)](https://datastax.com)** | Cloud-native, multi-region database built on Apache Cassandra featuring a MongoDB-compatible JSON Document API, vector search, and zero-ops scaling. | **$0/mo base** (Pay-as-you-go per read/write/storage unit beyond free credits). | **Always Free:** Monthly recurring credits (~20M–25M ops & tens of GB storage), up to 5 single-region serverless DBs (hibernates when credits exhaust). | **$1.6B peak valuation** (Acquired by IBM in May 2025) |
+| **[Couchbase Capella](https://couchbase.com)** | Managed cloud NoSQL document database combining memory-first key-value caching, SQL++ (N1QL) declarative JSON querying, full-text/vector search, and mobile offline sync. | **$0.15/node-hr** (Basic, 1-node min) or **$0.35/node-hr** (Developer Pro, 3-node min). | **Always Free:** 1 node with ~8 GB RAM, SQL++, full-text/vector search, and App Services (remains active in perpetuity with regular use). | **~$1.3B–$1.4B valuation** (~$220M TTM revenue; taken private in 2025) |
+| **[Neon (Managed PostgreSQL JSONB)](https://neon.tech)** | Serverless cloud PostgreSQL platform combining relational SQL with binary `JSONB` document storage, GIN indexing, and instant database branching. | **$0.106/CU-hr** compute + **$0.35/GB-mo** storage (Launch, $0/mo base). | **Always Free:** 100 projects, 100 CU-hours/project, 1 GB storage/project, 5 GB egress/mo (auto-suspends after 5 min inactivity). | **~$1B acquisition valuation** (Acquired by Databricks in May 2025) |
+| **[PlanetScale (Managed MySQL / Vitess JSON)](https://planetscale.com)** | Cloud-native MySQL & PostgreSQL platform powered by Vitess supporting native `JSON` columns, functional indexes, non-blocking schema migrations, and horizontal sharding. | **$5/mo** (Single-node PS-5) or **$15/mo** (HA) / **$39/mo** (Vitess MySQL). | **No free tier or free trial** (legacy free hobby plan retired; minimum $5/mo entry). | **$1B valuation** (Series D, Oct 2025; ~$15M–$50M est. ARR) |
+| **[Fauna](https://fauna.com)** | Serverless, globally distributed document-relational database featuring FQL querying, strict ACID consistency across regions, and native GraphQL APIs. | **Discontinued** (Managed cloud service shut down May 30, 2025). | **Discontinued** (No active free tier or trial; core tech open-sourced). | **Defunct** (Shut down May 30, 2025) |
 
 
 
